@@ -1,0 +1,7 @@
+## Build Guide:
+1. Make sure your firewall is cabled properly. It needs to be on the same lan as the host machine. <br/>
+2. Assign interfaces. Press 1 and go for it. Put in your mac addresses and assign wan as your em0 and your lan as your em1. Don't configure vlans unless you need to. Just hit enter when it asks for optional interface. If it just stops working afterwards and doesn't give you the ability to select an option again, wait 2 minutes then send ctrl+alt+delete. It seems to restart the system. Make sure to confirm that your previous settings are still in place when you reboot. Note that it will take like 5 minutes to reboot. <br/>
+3. Set IP addresses. Hit 2 and fill out your wan address first and then your lan address. You don't need DHCP, IPV6 or HTTP (USE HTTPS). 
+4. Configure IP on the windows host machine. Make sure you are admin on the machine. To do that just go to lusrmgr.msc (You'll have to type out the whole thing) and add a user. Once you've filled the form it will reset to zero, just close the form prompt and your new account will appear. Then add your account to the administrator group. Do this by hostname\Administrators. <br/>
+5. Open Pfsense on your workstation by typing the ipaddress of the firewall. Set the hostname to fw1-yourname and the domain name to yourname.local. Set the primary dns to 8.8.8.8 <br/>
+6. The only thing you need to do more is configure the wan by unchecking "Block private networks from entering via WAN". That's all you need to configure now.<br/>
