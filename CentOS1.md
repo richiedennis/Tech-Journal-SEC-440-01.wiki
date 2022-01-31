@@ -18,4 +18,6 @@
 2. Then we will have to add the author's pgp key. This way our system can trust the repository. We can do this with the following commands:
 * `wget http://www.webmin.com/jcameron-key.asc`
 * `sudo rpm --import jcameron-key.asc`
+3. Lastly, run the `sudo yum install webmin` command to install webmin.
+4. You can confirm webmin is installed by typing `whereis webmin`. Your output should look similar to the screenshot below.
 
