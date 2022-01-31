@@ -14,3 +14,4 @@
 
 ## Installing Webmin
 1. We will start by adding the Webmin repository to the system. We can do this by creating the following file called `webmin.repo` in the /etc/yum.repos.d/ directory.
+
