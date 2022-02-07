@@ -35,3 +35,5 @@
 * `sudo systemctl enable sddm`
 3. After doing all of that you should be able to `reboot` the system and see the KDE GUI.
 
+## Create A Sudo User with Webmin
+
