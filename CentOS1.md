@@ -48,9 +48,12 @@
 
 ## Configuring DNS with Webmin
 1. First we have to ensure that the DNS module is installed in Webmin.
-2. Within the menus on the left, click on Unused Modules to show a drop down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop down menu, the module is likely already installed and can be found under the Servers menu instead).
+2. Within the menus on the left, click on Unused Modules to show a drop down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
 3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/webmin%20dns%20menu.PNG)
 4. Fill out the ensuing menu with a domain name and an email and a template IP address and the rest of the menu can be left as the default. You should now have a master zone.
+
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/richard.PNG)
+5. Now we will attempt to create Address Records. Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records.
 
