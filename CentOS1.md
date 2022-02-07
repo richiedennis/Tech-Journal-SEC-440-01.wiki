@@ -45,3 +45,10 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20a%20webmin%20user.PNG)
 5. Click create a user and the new user should be created! You should now be able to logout of Webmin and log back in as your new user.
+
+## Configuring DNS with Webmin
+1. First we have to ensure that the DNS module is installed in Webmin.
+2. Within the menus on the left, click on Unused Modules to show a drop down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop down menu, the module is likely already installed and can be found under the Servers menu instead).
+3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
+
+
