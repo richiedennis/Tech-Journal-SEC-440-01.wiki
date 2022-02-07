@@ -23,3 +23,15 @@
 4. You can confirm webmin is installed by typing `whereis webmin`. Your output should look similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereis%20webmin.PNG)
+
+## Deploying KDE
+1. In order to configure Webmin, we need to be able to browse to it on a Web Browser. To do this, we will deploy a desktop environment known as KDE. The first step is enabling and updating repositories. We can do this by running the following commands:
+* `sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm`
+* `sudo dnf update -y`
+* `sudo dnf --enablerepo=epel,powertools group -y install "KDE Plasma Workspaces" "base-x"`
+2. After the installation we need to set the GUI to run default when the system is turned on. We also want to enable SDDM window manager and disable GDM window manager.
+* `sudo systemctl set-default graphical.target`
+* `sudo systemctl disable gdm`
+* `sudo systemctl enable sddm`
+3. After doing all of that you should be able to `reboot` the system and see the KDE GUI.
+
