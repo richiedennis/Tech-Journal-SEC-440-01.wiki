@@ -41,5 +41,5 @@
 2. In order to create a privileged user, we will click on Webmin on the menu on the left and then select Webmin Users within the ensuing drop-down menu.
 3. When the page loads, click on "create a new privileged user." If you want to create a regular user without any privileges, click on "create a new safe user."
 4. Within the 'Webmin user access rights' menu (shown below), fill out the username, password, and Real Name for the new user. You also may browse the following three menus below (User interface options, Security and limit options, Available Webmin modules) to change languages, minimum password length, and inactivity logout time and add modules like Webmin Actions Log, servers, and services. Only the first menu is required to create a user, however.
-
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20a%20webmin%20user.PNG)
 5. Click create a user and the new user should be created! You should now be able to logout of Webmin and log back in as your new user.
