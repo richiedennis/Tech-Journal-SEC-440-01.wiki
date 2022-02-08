@@ -57,3 +57,8 @@
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/richard.PNG)
 5. Now we will attempt to create Address Records. Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records.
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/address%20records.PNG)
+6. Lastly, we will set up Name Server Records. Go to the Domain you created and click on Name Servers.
+7. Here you can fill out the 'Add Name Server Record' menu with a Zone Name and a Name Server. 
+8. At the bottom of the page, you should now see your new name server. 
+
