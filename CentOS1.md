@@ -70,3 +70,7 @@
 3. After 'DHCP Server' is installed, we can go to the page for it and click Add a new subnet towards the top of the page. 
 4. Fill in the required fills like below including Network name, address, netmask, and address range.
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20subnet.PNG)
+5. After seeing the subnet pictured on the menu, click on the option below it, 'Edit Client Options.'
+6. Here you can enter the Default Router IP, the Broadcast Address, as well as a DNS address.
+7. Save this and DHCP should be configured!
