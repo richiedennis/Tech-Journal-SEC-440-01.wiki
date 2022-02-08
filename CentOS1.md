@@ -62,3 +62,4 @@
 7. Here you can fill out the 'Add Name Server Record' menu with a Zone Name and a Name Server. 
 8. At the bottom of the page, you should now see your new name server. 
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/name%20server.PNG)
