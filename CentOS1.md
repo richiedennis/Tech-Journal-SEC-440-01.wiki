@@ -65,7 +65,7 @@
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/name%20server.PNG)
 
 ## Configuring DHCP with Webmin
-1. 1. First, we have to ensure that the DHCP module is installed in Webmin.
+1. First, we have to ensure that the DHCP module is installed in Webmin.
 2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'DHCP Server'. Click on this and then click the green Install button. (If you do not see 'DHCP Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
 3. After 'DHCP Server' is installed, we can go to the page for it and click Add a new subnet towards the top of the page. 
 4. Fill in the required fills like below including Network name, address, netmask, and address range.
