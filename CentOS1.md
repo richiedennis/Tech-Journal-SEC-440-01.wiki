@@ -44,11 +44,11 @@
 4. Within the 'Webmin user access rights' menu (shown below), fill out the username, password, and Real Name for the new user. You also may browse the following three menus below (User interface options, Security and limit options, Available Webmin modules) to change languages, minimum password length, and inactivity logout time and add modules like Webmin Actions Log, servers, and services. Only the first menu is required to create a user, however.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20a%20webmin%20user.PNG)
-5. Click create a user and the new user should be created! You should now be able to logout of Webmin and log back in as your new user.
+5. Click create a user and the new user should be created! You should now be able to log out of Webmin and log back in as your new user.
 
 ## Configuring DNS with Webmin
 1. First we have to ensure that the DNS module is installed in Webmin.
-2. Within the menus on the left, click on Unused Modules to show a drop down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
+2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
 3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/webmin%20dns%20menu.PNG)
@@ -63,3 +63,10 @@
 8. At the bottom of the page, you should now see your new name server. 
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/name%20server.PNG)
+
+## Configuring DHCP with Webmin
+1. 1. First, we have to ensure that the DHCP module is installed in Webmin.
+2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'DHCP Server'. Click on this and then click the green Install button. (If you do not see 'DHCP Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
+3. After 'DHCP Server' is installed, we can go to the page for it and click Add a new subnet towards the top of the page. 
+4. Fill in the required fills like below including Network name, address, netmask, and address range.
+
