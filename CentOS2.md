@@ -23,3 +23,7 @@
 4. You can confirm webmin is installed by typing `whereis webmin`. Your output should look similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereis%20webmin.PNG)
+
+## Assign DHCP Address
+1. In order to assign a DHCP address, there are only a few simple things to do.
+2. Run the command `nmtui` and click on edit a connection and then the interface being used for the internet. After that 
