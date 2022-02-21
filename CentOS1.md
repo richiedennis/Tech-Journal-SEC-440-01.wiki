@@ -72,5 +72,5 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20subnet.PNG)
 5. After seeing the subnet pictured on the menu, click on the option below it, 'Edit Client Options.'
-6. Here you can enter the Default Router IP, the Broadcast Address, as well as a DNS address.
-7. Save this and DHCP should be configured!
+6. Here you can enter the domain (mine is richard.local) as well as a DNS address of where the DNS Server is (mine is 192.168.1.100)
+7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
