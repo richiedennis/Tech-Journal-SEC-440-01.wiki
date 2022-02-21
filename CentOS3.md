@@ -30,5 +30,7 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/nmtui.PNG)
 3. Now after that connection is saved. Go back to the command line and run `sudo dhclient -r` to release the current IP.
+
 4. Then run `sudo dhclient` to pick up a new IP.
+
 5. Check the ip address and it should match an IP in the specified ip range you set on the DHCP Server. 
