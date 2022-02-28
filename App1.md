@@ -23,17 +23,3 @@
 4. You can confirm webmin is installed by typing `whereis webmin`. Your output should look similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereis%20webmin.PNG)
-
-## Assign DHCP Address
-
-1. In order to assign a DHCP address, there are only a few simple things to do.
-
-2. Run the command `nmtui` and click on edit a connection and then the interface being used for the internet. After that edit the DNS Address to the IP of where the DNS Server is as well as the search domain.
-
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/nmtui.PNG)
-
-3. Now after that connection is saved. Go back to the command line and run `sudo dhclient -r` to release the current IP.
-
-4. Then run `sudo dhclient` to pick up a new IP.
-
-5. Check the ip address and it should match an IP in the specified ip range you set on the DHCP Server. 
