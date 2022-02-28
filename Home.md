@@ -8,6 +8,8 @@
 | [[CentOS2]]    | 192.168.1.101 | Centos 7, Webmin Installed, DHCP Address |
 | [[CentOS3]]    | 192.168.1.102 | Centos 7, Webmin Installed, DHCP Address |
 | [[CentOS4]]    | 192.168.1.103 | Centos 7, Webmin Installed, DHCP Address |
+| [[Client1]]    | DHCP Address | Windows 10 Workstation |
+
 
 ## Week 2
 * [[Project Progress Update]]
