@@ -8,6 +8,8 @@
 | [[App1]]    | 192.168.1.101 | Centos 7, Webmin Installed, DHCP Address |
 | [[Client1]]    | DHCP Address | Windows 10 Workstation, Domain Joined, DHCP Assigned Address |
 
+## Network Architecture
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/Webmin%20Architecture.drawio.png)
 
 ## Week 2
 * [[Project Progress Update]]
