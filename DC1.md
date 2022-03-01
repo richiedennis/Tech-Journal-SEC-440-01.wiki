@@ -60,8 +60,10 @@
 6. Now we will attempt to create Address Records. Go into your forward zone and Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records. Make sure under Update reverse, the Yes box is marked. This will automatically add the addresses into the reverse zone you configured so we won't have to do it manually. See following screenshot.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/addresses.PNG)
+
 7. After all the addresses are in and saved. Head back into the main Bind DNS Server page and click the Check BIND config button. This will display if there any errors that will have to be resolved for the the DNS Server to work. If there are some, you will have to address these. 
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/check%20bind%20config.PNG)
 
 8. If there are no errors, we can power on the server. Click on the power on button in the top right corner of the server page, if the button looks like the following screenshot after being clicked, it means your server is up and running!
 
