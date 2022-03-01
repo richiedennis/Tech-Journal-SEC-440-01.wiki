@@ -4,8 +4,8 @@
 | VM Name  | LAN IP | Description |
 | ---------| ------ | ----------- |
 | [[Firewall]]      | 192.168.1.1/24 WAN on 10.200.200.123/24 | Basic PFSense Firewall |
-| [[DC1]]    | 192.168.1.100 | Centos 7, Webmin Installed, Desktop Environment, DNS Server, DHCP Server |
-| [[App1]]    | 192.168.1.101 | Centos 7, Webmin Installed, DHCP Address |
+| [[DC1]]    | 192.168.1.100 | Centos 7, Webmin Installed, Desktop Environment, Domain Controller, DHCP Server |
+| [[App1]]    | 192.168.1.101 | Centos 7, Webmin Installed |
 | [[Client1]]    | DHCP Address | Windows 10 Workstation, Domain Joined, DHCP Assigned Address |
 
 ## Network Architecture
