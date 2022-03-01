@@ -52,15 +52,14 @@
 3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/webmin%20dns%20menu.PNG)
-4. Fill out the ensuing menu with a domain name and an email and a template IP address and the rest of the menu can be left as the default. You should now have a master zone.
+4. Fill out the ensuing menu with a domain name and an email and a template IP address and the rest of the menu can be left as the default. Make sure you have the forward zone option selected at the top of the page. You should now have a master zone.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/richard.PNG)
-5. Now we will attempt to create Address Records. Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records.
 
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/address%20records.PNG)
-6. Lastly, we will set up Name Server Records. Go to the Domain you created and click on Name Servers.
-7. Here you can fill out the 'Add Name Server Record' menu with a Zone Name and a Name Server. 
-8. At the bottom of the page, you should now see your new name server. 
+5. Before we add any addresses, we have to ensure we have a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. 
+6. Now we will attempt to create Address Records. Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records.
+
+
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/name%20server.PNG)
 
