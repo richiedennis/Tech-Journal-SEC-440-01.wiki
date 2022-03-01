@@ -56,12 +56,18 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/richard.PNG)
 
-5. Before we add any addresses, we have to ensure we have a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. 
-6. Now we will attempt to create Address Records. Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records.
+5. Before we add any addresses, we have to ensure we have a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. Make the name of this zone the first three octets of the IP addresses you wish to have within the domain. For example, mine would be named `192.168.1`.
+6. Now we will attempt to create Address Records. Go into your forward zone and Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records. Make sure under Update reverse, the Yes box is marked. This will automatically add the addresses into the reverse zone you configured so we won't have to do it manually. See following screenshot.
+
+
+7. After all the addresses are in and saved. Head back into the main Bind DNS Server page and click the Check BIND config button. This will display if there any errors that will have to be resolved for the the DNS Server to work. If there are some, you will have to address these. 
+
+
+8. If there are no errors, we can power on the server. Click on the power on button in the top right corner of the server page, if the button looks like the following screenshot after being clicked, it means your server is up and running!
 
 
 
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/name%20server.PNG)
+
 
 ## Configuring DHCP with Webmin
 1. First, we have to ensure that the DHCP module is installed in Webmin.
