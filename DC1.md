@@ -10,39 +10,39 @@
 9. Enter the command: `sudo adduser _username_`(use whatever name you please). This will create a new user on the system.
 10. Follow this up with: `sudo passwd _username_`. This will allow you to create a password for the new user.
 11. Finally enter: `sudo usermod -aG wheel _username_`. This command gives the new user root access.
-12. Reboot your system after for all changes to take effect. 
+12. Reboot the system after for all changes to take effect. 
 
 ## Installing Webmin
-1. We will start by adding the Webmin repository to the system. We can do this by creating the following file called `webmin.repo` in the /etc/yum.repos.d/ directory.
+1. Start by adding the Webmin repository to the system. This can be done by creating the following file called `webmin.repo` in the /etc/yum.repos.d/ directory.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/webmin%20config%20file.PNG)
-2. Then we will have to add the author's pgp key. This way our system can trust the repository. We can do this with the following commands:
+2. Then add the author's pgp key. This way the system can trust the repository. This can be done with the following commands:
 * `wget http://www.webmin.com/jcameron-key.asc`
 * `sudo rpm --import jcameron-key.asc`
 3. Lastly, run the `sudo yum install webmin` command to install webmin.
-4. You can confirm webmin is installed by typing `whereis webmin`. Your output should look similar to the screenshot below.
+4. Confirm webmin is installed by typing `whereis webmin`. Output should look similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereis%20webmin.PNG)
 
 ## Deploying KDE
-1. In order to configure Webmin, we need to be able to browse to it on a Web Browser. To do this, we will deploy a desktop environment known as KDE. The first step is enabling and updating repositories. We can do this by running the following commands:
+1. In order to configure Webmin, browsing to it on a Web Browser must be a capability. To do this, deploy a desktop environment known as KDE. The first step is enabling and updating repositories. This can be done by running the following commands:
 * `sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm`
 * `sudo dnf update -y`
 * `sudo dnf --enablerepo=epel,powertools group -y install "KDE Plasma Workspaces" "base-x"`
-2. After the installation we need to set the GUI to run default when the system is turned on. We also want to enable SDDM window manager and disable GDM window manager.
+2. After the installation set the GUI to run default when the system is turned on. Also enable SDDM window manager and disable GDM window manager.
 * `sudo systemctl set-default graphical.target`
 * `sudo systemctl disable gdm`
 * `sudo systemctl enable sddm`
-3. After doing all of that you should be able to `reboot` the system and see the KDE GUI.
+3. After doing all of that `reboot` the system and see the KDE GUI.
 
 ## Create A User
-1. After browsing to Webmin on the desktop environment and logging into the root account when prompted, you should be greeted with a Webmin Desktop that appears similar to the screenshot below.
+1. After browsing to Webmin on the desktop environment and logging into the root account when prompted, there should be greeted with a Webmin Desktop that appears similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/Webmin%20Desktop.PNG)
 
-2. In order to create a privileged user, we will click on Webmin on the menu on the left and then select Webmin Users within the ensuing drop-down menu.
+2. In order to create a privileged user, click on Webmin on the menu on the left and then select Webmin Users within the ensuing drop-down menu.
 
-3. When the page loads, click on "create a new privileged user." If you want to create a regular user without any privileges, click on "create a new safe user."
+3. When the page loads, click on "create a new privileged user." To create a regular user without any privileges, click on "create a new safe user."
 
 4. Within the 'Webmin user access rights' menu (shown below), fill out the username, password, and Real Name for the new user. You also may browse the following three menus below (User interface options, Security and limit options, Available Webmin modules) to change languages, minimum password length, and inactivity logout time and add modules like Webmin Actions Log, servers, and services. Only the first menu is required to create a user, however.
 
