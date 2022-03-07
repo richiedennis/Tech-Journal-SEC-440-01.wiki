@@ -86,6 +86,10 @@
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
 
 ## Configuring Samba File Services
+1. The Samba module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
+2. After the installation some default shares should be created allowing for all users within the file share to be able to read and write to the home directory.
+
+
 
 ## Configuring Apache Webserver
 1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
