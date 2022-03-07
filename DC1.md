@@ -99,3 +99,4 @@
 
 4. Using a web browser and searching for the IP and Port Number should yield a similar result as the screenshot below.
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apachebrowse.PNG)
