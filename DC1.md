@@ -63,7 +63,7 @@
 5. Before we add any addresses, we have to ensure we have a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. Make the name of this zone the first three octets of the IP addresses you wish to have within the domain. For example, mine would be named `192.168.1`.
 6. Now we will attempt to create Address Records. Go into your forward zone and Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records. Make sure under Update reverse, the Yes box is marked. This will automatically add the addresses into the reverse zone you configured so we won't have to do it manually. See following screenshot.
 
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/addresses.PNG)
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/new%20address%20records.PNG)
 
 7. After all the addresses are in and saved. Head back into the main Bind DNS Server page and click the Check BIND config button. This will display if there any errors that will have to be resolved for the the DNS Server to work. If there are some, you will have to address these. 
 
