@@ -1,14 +1,14 @@
 ## Build Guide
 1. Run the `nmtui` command
 2. Select the 'Edit a connection' option in the menu
-3. Select the interface you want to configure
+3. Select the interface to configure
 4. Enter the IP address **with the subnet mask**. Note: If the subnet mask isn't entered it will enter one by default.
 5. Also enter a gateway and DNS servers as well as a search domain if applicable.
 6. Go back to the main menu and click activate a connection and deactivate and reactive the interface.
-7. At the menu again click on 'Set system hostname' and enter your hostname. 
+7. At the menu again click on 'Set system hostname' and enter the hostname. 
 8. Leave the `nmtui` menu and head back to the command line.
-9. Enter the command: `sudo adduser _username_`(use whatever name you please). This will create a new user on the system.
-10. Follow this up with: `sudo passwd _username_`. This will allow you to create a password for the new user.
+9. Enter the command: `sudo adduser _username_`. This will create a new user on the system.
+10. Follow this up with: `sudo passwd _username_`. This will allow the creation of a password for the new user.
 11. Finally enter: `sudo usermod -aG wheel _username_`. This command gives the new user root access.
 12. Reboot the system after for all changes to take effect. 
 
@@ -44,55 +44,55 @@
 
 3. When the page loads, click on "create a new privileged user." To create a regular user without any privileges, click on "create a new safe user."
 
-4. Within the 'Webmin user access rights' menu (shown below), fill out the username, password, and Real Name for the new user. You also may browse the following three menus below (User interface options, Security and limit options, Available Webmin modules) to change languages, minimum password length, and inactivity logout time and add modules like Webmin Actions Log, servers, and services. Only the first menu is required to create a user, however.
+4. Within the 'Webmin user access rights' menu (shown below), fill out the username, password, and Real Name for the new user. Also browse the following three menus below (User interface options, Security and limit options, Available Webmin modules) to change languages, minimum password length, and inactivity logout time and add modules like Webmin Actions Log, servers, and services. Only the first menu is required to create a user, however.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20a%20webmin%20user.PNG)
 
-5. Click create a user and the new user should be created! You should now be able to log out of Webmin and log back in as your new user.
+5. Click create a user and the new user should be created! Log out of Webmin and log back in as the new user.
 
 ## Configuring DNS
-1. First we have to ensure that the DNS module is installed in Webmin.
-2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
-3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
+1. First, ensure that the DNS module is installed in Webmin.
+2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down to 'BIND DNS Server'. Click on this and then click the green Install button. (If there is no 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
+3. After the module is installed there should be a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/webmin%20dns%20menu.PNG)
-4. Fill out the ensuing menu with a domain name and an email and a template IP address and the rest of the menu can be left as the default. Make sure you have the forward zone option selected at the top of the page. You should now have a master zone.
+4. Fill out the ensuing menu with a domain name and an email and a template IP address and the rest of the menu can be left as the default. Make sure the forward zone option is selected at the top of the page. There should now be a master zone.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/richard.PNG)
 
-5. Before we add any addresses, we have to ensure we have a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. Make the name of this zone the first three octets of the IP addresses you wish to have within the domain. For example, mine would be named `192.168.1`.
-6. Now we will attempt to create Address Records. Go into your forward zone and Click on Address. Type in a name and address. You should now see an Address at the bottom of your Address Records. Make sure under Update reverse, the Yes box is marked. This will automatically add the addresses into the reverse zone you configured so we won't have to do it manually. See following screenshot.
+5. Before adding any addresses, ensure there is a reverse address as well. Go back in and add a master zone but this time with the reverse zone option selected. Make the name of this zone the first three octets of the IP addresses are within the domain. An example would be `192.168.1`.
+6. Now attempt to create Address Records. Go into the forward zone and Click on Address. Type in a name and address. There should now be an Address at the bottom of the Address Records. Make sure under Update reverse, the Yes box is marked. This will automatically add the addresses into the reverse zone that was configured so it won't have to do it manually. See following screenshot.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/new%20address%20records.PNG)
 
-7. After all the addresses are in and saved. Head back into the main Bind DNS Server page and click the Check BIND config button. This will display if there any errors that will have to be resolved for the the DNS Server to work. If there are some, you will have to address these. 
+7. After all the addresses are in and saved. Head back into the main Bind DNS Server page and click the Check BIND config button. This will display if there any errors that will have to be resolved for the the DNS Server to work. If there are some, address them. 
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/checkbindconfig2.png)
 
-8. If there are no errors, we can power on the server. Click on the power on button in the top right corner of the server page, if the button looks like the following screenshot after being clicked, it means your server is up and running!
+8. If there are no errors, power on the server. Click on the power on button in the top right corner of the server page, if the button looks like the following screenshot after being clicked, it means the server is up and running!
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/restartdns.png)
 
 ## Configuring DHCP
-1. First, we have to ensure that the DHCP module is installed in Webmin.
-2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'DHCP Server'. Click on this and then click the green Install button. (If you do not see 'DHCP Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
-3. After 'DHCP Server' is installed, we can go to the page for it and click Add a new subnet towards the top of the page. 
+1. First, ensure that the DHCP module is installed in Webmin.
+2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down to 'DHCP Server'. Click on this and then click the green Install button. (If there is no 'DHCP Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
+3. After 'DHCP Server' is installed, go to the page for it and click Add a new subnet towards the top of the page. 
 4. Fill in the required fills like below including Network name, address, netmask, and address range.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20subnet.PNG)
 
 5. After seeing the subnet pictured on the menu, click on the option below it, 'Edit Client Options.'
-6. Here you can enter the domain (college.com) as well as a DNS address of where the DNS Server is (192.168.1.100)
+6. Enter the domain (college.com) as well as a DNS address of where the DNS Server is (192.168.1.100)
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
 
 ## Configuring Samba File Services
 
 ## Configuring Apache Webserver
-1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done and then we can create a webserver.
+1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apache1.PNG)
 
-2. On the Apache Webserver page we will start by click 'Create virtual host' and setting up an apache page.
+2. On the Apache Webserver page start by clicking 'Create virtual host' and setting up an apache page.
 3. On the creation page make sure to enter a Specific Address (the address the webserver is running on) and the Port (typically port 80).
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apachenew2.png)
