@@ -35,7 +35,7 @@
 * `sudo systemctl enable sddm`
 3. After doing all of that you should be able to `reboot` the system and see the KDE GUI.
 
-## Create A User with Webmin
+## Create A User
 1. After browsing to Webmin on the desktop environment and logging into the root account when prompted, you should be greeted with a Webmin Desktop that appears similar to the screenshot below.
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/Webmin%20Desktop.PNG)
@@ -50,7 +50,7 @@
 
 5. Click create a user and the new user should be created! You should now be able to log out of Webmin and log back in as your new user.
 
-## Configuring DNS with Webmin
+## Configuring DNS
 1. First we have to ensure that the DNS module is installed in Webmin.
 2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'BIND DNS Server'. Click on this and then click the green Install button. (If you do not see 'BIND DNS Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
 3. After the module is installed you should see a handful of boxes within the BIND DNS Server menu. To create a new Domain, scroll down to where it says **There are no DNS zones defined for this name server** and click 'Create master zone.'
@@ -73,7 +73,7 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/restartdns.png)
 
-## Configuring DHCP with Webmin
+## Configuring DHCP
 1. First, we have to ensure that the DHCP module is installed in Webmin.
 2. Within the menus on the left, click on Unused Modules to show a drop-down menu. Scroll down until you see 'DHCP Server'. Click on this and then click the green Install button. (If you do not see 'DHCP Server' within this drop-down menu, the module is likely already installed and can be found under the Servers menu instead).
 3. After 'DHCP Server' is installed, we can go to the page for it and click Add a new subnet towards the top of the page. 
@@ -85,6 +85,13 @@
 6. Here you can enter the domain (mine is college.com) as well as a DNS address of where the DNS Server is (mine is 192.168.1.100)
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
 
-## Configuring Apache Webserver with Webmin
+## Configuring Samba File Services
+
+## Configuring Apache Webserver
 1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done and then we can create a webserver.
+
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apache1.PNG)
+
+2. On the Apache Webserver page we will start by click 'Create virtual host' and setting up an apache page.
+3. On the creation page make sure to enter a Specific address, the address the webserver is running on, and the Port (typically port 80).
 
