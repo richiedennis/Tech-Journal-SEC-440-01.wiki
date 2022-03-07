@@ -103,7 +103,9 @@
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/samba%20file%20permissions%202.png)
 
-6. After this is complete, files created in the /home directory by a valid user should be able to be accessed by other users on any client within the Domain. 
+6. Finally, go into the Webmin Users module and ensure that all Unix Users are synced with Webmin.
+
+7. After this is complete, files created in the /home directory by a valid user should be able to be accessed by other users on any client within the Domain. 
 
 ## Configuring Apache Webserver
 1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
