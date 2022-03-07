@@ -71,7 +71,7 @@
 
 8. If there are no errors, we can power on the server. Click on the power on button in the top right corner of the server page, if the button looks like the following screenshot after being clicked, it means your server is up and running!
 
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apply%20configuration.PNG)
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/restartdns.png)
 
 ## Configuring DHCP with Webmin
 1. First, we have to ensure that the DHCP module is installed in Webmin.
