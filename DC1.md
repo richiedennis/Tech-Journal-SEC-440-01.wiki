@@ -84,3 +84,5 @@
 5. After seeing the subnet pictured on the menu, click on the option below it, 'Edit Client Options.'
 6. Here you can enter the domain (mine is college.com) as well as a DNS address of where the DNS Server is (mine is 192.168.1.100)
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
+
+## Configuring Apache Webserver with Webmin
