@@ -82,7 +82,7 @@
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/create%20subnet.PNG)
 
 5. After seeing the subnet pictured on the menu, click on the option below it, 'Edit Client Options.'
-6. Here you can enter the domain (mine is college.com) as well as a DNS address of where the DNS Server is (mine is 192.168.1.100)
+6. Here you can enter the domain (college.com) as well as a DNS address of where the DNS Server is (192.168.1.100)
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
 
 ## Configuring Samba File Services
@@ -93,5 +93,9 @@
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apache1.PNG)
 
 2. On the Apache Webserver page we will start by click 'Create virtual host' and setting up an apache page.
-3. On the creation page make sure to enter a Specific address, the address the webserver is running on, and the Port (typically port 80).
+3. On the creation page make sure to enter a Specific Address (the address the webserver is running on) and the Port (typically port 80).
+
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/apachenew2.png)
+
+4. Using a web browser and searching for the IP and Port Number should yield a similar result as the screenshot below.
 
