@@ -89,7 +89,19 @@
 1. The Samba module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
 2. After the installation some default shares should be created allowing for all users within the file share to be able to read and write to the home directory.
 
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/samba2.png)
 
+3. To create a new share, click the Create a new file share button. Within this menu, fill out a Share name and choose the directory to share. Leave the rest of the menu as default.
+
+picture
+
+4. After this, at the main Samba page, click on the newly create share. Click on the Security and Access Control menu. Here, add the valid users that should be able to use this file service. 
+
+picture
+
+5. Now go back to the share and click on File Permissions. Change the Force Unix file mode and Force Unix Directory Mode to 755.
+
+picture
 
 ## Configuring Apache Webserver
 1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done before server creation can take place.
