@@ -86,3 +86,5 @@
 7. Save this and then scroll to the bottom of the DHCP menu. Click on the green Start Server button and the server should be active!
 
 ## Configuring Apache Webserver with Webmin
+1. The Apache Webserver module should be found under the Un-used Modules section in the menu on the left. If it isn't installed, that will have to be done and then we can create a webserver.
+
