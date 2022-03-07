@@ -4,4 +4,6 @@
 3. Set IP addresses. Hit 2 and fill out your wan address first and then your lan address. You don't need DHCP, IPV6 or HTTP (USE HTTPS). 
 4. Configure IP on the windows host machine. Make sure you are admin on the machine. To do that just go to lusrmgr.msc (You'll have to type out the whole thing) and add a user. Once you've filled the form it will reset to zero, just close the form prompt and your new account will appear. Then add your account to the administrator group. Do this by hostname\Administrators. <br/>
 5. Open Pfsense on your workstation by typing the ipaddress of the firewall. Set the hostname to fw1-yourname and the domain name to yourname.local. Set the primary dns to 8.8.8.8 <br/>
-6. The only thing you need to do more is configure the wan by unchecking "Block private networks from entering via WAN". That's all you need to configure now.<br/>
+6. The only thing you need to do more is configure the wan by unchecking "Block private networks from entering via WAN". That's all you need to configure now. After everthing is done and saved, your pfsense page should resemble the following screenshot.<br/>
+
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/pfsense.PNG)
