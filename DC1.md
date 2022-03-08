@@ -22,7 +22,7 @@
 3. Lastly, run the `sudo yum install webmin` command to install webmin.
 4. Confirm webmin is installed by typing `whereis webmin`. Output should look similar to the screenshot below.
 
-![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereis%20webmin.PNG)
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/whereiswebmin.PNG)
 
 ## Deploying KDE
 1. In order to configure Webmin, browsing to it on a Web Browser must be a capability. To do this, deploy a desktop environment known as KDE. The first step is enabling and updating repositories. This can be done by running the following commands:
