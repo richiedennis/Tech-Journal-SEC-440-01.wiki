@@ -18,5 +18,8 @@
 ## Week 4
 * [[Project Progress Update 2]]
 
-# Week 6
+## Week 6
 * [[Project Progress Update 3]]
+
+## Week 8
+* [[Project Progress Update 4]]
