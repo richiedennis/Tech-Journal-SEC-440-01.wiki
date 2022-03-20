@@ -17,7 +17,7 @@ and then follow these steps <br/>
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/samba%20add%20location.png)
 
-2. Once in the menu, select 'Choose a custom network location.' Here enter the file share in the following format: \\{IP of system hosting samba}\{name of file share}. Example: \\192.168.100.2\Home Custom Share
+2. Once in the menu, select 'Choose a custom network location.' Here enter the file share in the following format: \\\{IP of system hosting samba}\{name of file share}. Example: \\\192.168.100.2\Home Custom Share
 
 ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/Samba%20Windows.PNG)
 
