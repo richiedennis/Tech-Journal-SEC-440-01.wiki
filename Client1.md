@@ -15,9 +15,12 @@ and then follow these steps <br/>
 ## Samba File Services
 1. Open File Explorer and right click on 'This PC' and select 'Add a network location'
 
-picture
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/samba%20add%20location.png)
 
 2. Once in the menu, select 'Choose a custom network location.' Here enter the file share in the following format: \\{IP of system hosting samba}\{name of file share}. Example: \\192.168.100.2\Home Custom Share
 
-picture
+![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/Samba%20Windows.PNG)
 
+3. After, the wizard will require credentials of an authenticated Samba user to allow the file share to be created. Using the Root credentials from the synced Samba users should work.
+
+ ![](https://github.com/richiedennis/Tech-Journal-SEC-440-01/blob/main/samba%20works.PNG)
