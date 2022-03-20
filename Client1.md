@@ -12,7 +12,12 @@ and then follow these steps <br/>
 `ipconfig /release`
 `ipconfig /renew`
 
-## Domain
-1. Go to System setting in the Control Panel.
-2. Edit settings and manually input the domain name.
-3. Put in credentials for the domain. 
+## Samba File Services
+1. Open File Explorer and right click on 'This PC' and select 'Add a network location'
+
+picture
+
+2. Once in the menu, select 'Choose a custom network location.' Here enter the file share in the following format: \\{IP of system hosting samba}\{name of file share}. Example: \\192.168.100.2\Home Custom Share
+
+picture
+
