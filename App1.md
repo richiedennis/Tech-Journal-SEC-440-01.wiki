@@ -29,5 +29,6 @@
 2. Next, create a group that will contain users that need access to the share. This can be done with the following command: `groupadd -g 6000 _nameofgroup_`
 3. Then add the users to the new group: `usermod -G _nameofgroup_ -a _user_`
 4. Create a directory to mount the Samba share to: `mkdir /samba_share`
-5. Finally, mount the share with the following command: `sudo mount.cifs \\\\[ip of samba server]\\[name of share] samba_share`. Example: `sudo mount.cifs \\\\192.168.100.2\\WebminShare samba_share`
+5. Finally, mount the share with the following command: `sudo mount.cifs \\\\[ip of samba server]\\[name of share] samba_share`. 
+* Example: `sudo mount.cifs \\\\192.168.100.2\\WebminShare samba_share`
 6. There will be a prompt for root credentials for the share. Enter that in and the share should be available!
